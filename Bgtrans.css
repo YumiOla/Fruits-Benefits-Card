@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px rgb(0, 0, 0, 0.5);
+    transition: 0.3s;
+    padding: 20px 40px;
+}
+
+.imgbox{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    transform: translateY(-30px);
+    
+}
+
+img{
+    
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card:hover{
+    height: 500px;
+}
+
+.content{
+    text-align: center;
+    padding: 10px 20px;
+    transform: translateY(-500px);
+    opacity: 0;
+}
+
+.card:hover .content{
+    transform: translateY(-300px);
+    opacity: 1;
+};
